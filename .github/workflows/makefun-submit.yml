@@ -79,7 +79,6 @@ jobs:
             --repo "${GITHUB_WORKSPACE}" \
             --out /tmp/transcripts.tar.gz \
             --session "${GITHUB_WORKSPACE}/.makefun/session.jsonl" \
-            --session "${GITHUB_WORKSPACE}/.makefun/session-fix.jsonl" \
             --parent-session "${GITHUB_WORKSPACE}/.makefun/parent-session.jsonl" \
             --prompt-file "${GITHUB_WORKSPACE}/.makefun/prompt.txt" \
             --prompt-origin handed-off \
